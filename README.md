@@ -91,7 +91,7 @@ That’s  all Folks. Hope this can help you in some way.
 ---
 
 SUPPORT US ► 
-- Consider Subscribing: https://bit.ly/2DgZyuq
+- Consider Subscribing: https://www.youtube.com/@Jenkins_Robotics
 - Patreon ➔ https://www.patreon.com/JenkinsRobotics
 
 FOLLOW US ►
